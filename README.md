@@ -162,5 +162,6 @@ plan to redistribute builds or the game files, check with the rights holders fir
 
 ## Built by
 
-README.md: Claude Sonnet 5.5\n
+README.md: Claude Sonnet 5.5
+
 The Port: Gemini Helium
