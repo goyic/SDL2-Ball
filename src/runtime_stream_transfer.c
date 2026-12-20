@@ -1,0 +1,90 @@
+#include "runtime_stream_transfer.h"
+
+/* FUNCTION: DXBALL 0x00417A30 */
+int dxball_crt_fclose(DxBallCrtStream *stream)
+{
+    int status = -1;
+    if (stream->flags & 0x40) {
+        stream->flags = 0;
+        return status;
+    }
+    if (stream->flags & 0x83) {
+        status = dxball_crt_flush_buffer(stream);
+        dxball_crt_free_buffer(stream);
+        if (dxball_crt_close(stream->descriptor) < 0) status = -1;
+        else if (stream->temporary_name != NULL) {
+            dxball_heap_release(stream->temporary_name);
+            stream->temporary_name = NULL;
+        }
+    }
+    stream->flags = 0;
+    return status;
+}
+
+/* FUNCTION: DXBALL 0x0041A5A0 */
+DxBallCrtStream *dxball_crt_get_stream(void)
+{
+    DxBallCrtStream *stream = NULL;
+    int index;
+    for (index = 0; index < dxball_crt_stream_limit; ++index) {
+        if (dxball_crt_streams[index] != NULL) {
+            if ((dxball_crt_streams[index]->flags & 0x83) == 0) {
+                stream = dxball_crt_streams[index];
+                break;
+            }
+        } else {
+            dxball_crt_streams[index] = (DxBallCrtStream *)dxball_runtime_malloc(sizeof(*stream));
+            if (dxball_crt_streams[index] != NULL) stream = dxball_crt_streams[index];
+            break;
+        }
+    }
+    if (stream != NULL) {
+        stream->count = 0;
+        stream->flags = 0;
+        stream->buffer = NULL;
+        stream->cursor = NULL;
+        stream->temporary_name = NULL;
+        stream->descriptor = -1;
+    }
+    return stream;
+}
+
+/* FUNCTION: DXBALL 0x0041DFA0 */
+int dxball_crt_isatty(int descriptor)
+{
+    return (unsigned int)descriptor < (unsigned int)_nhandle
+        ? (int)(signed char)__pioinfo[descriptor >> 5][descriptor & 31].flags & 0x40
+        : 0;
+}
+
+/* FUNCTION: DXBALL 0x00418220 */
+int dxball_crt_fill_input(DxBallCrtStream *argument)
+{
+    register DxBallCrtStream *stream;
+    stream = argument;
+    if ((stream->flags & 0x83) == 0 || (stream->flags & 0x40)) return -1;
+    if (stream->flags & 2) {
+        stream->flags |= 0x20;
+        return -1;
+    }
+    stream->flags |= 1;
+    if ((stream->flags & 0x10c) == 0) dxball_crt_get_buffer(stream);
+    else stream->cursor = stream->buffer;
+    stream->count = dxball_crt_read(stream->descriptor, stream->buffer, stream->capacity);
+    if (stream->count == 0 || stream->count == -1) {
+        stream->flags |= stream->count ? 0x20 : 0x10;
+        stream->count = 0;
+        return -1;
+    }
+    if ((stream->flags & 0x82) == 0) {
+        DxBallLowioRecord *record = stream->descriptor == -1
+            ? &dxball_crt_invalid_io
+            : &__pioinfo[stream->descriptor >> 5][stream->descriptor & 31];
+        if ((record->flags & 0x82) == 0x82) stream->flags |= 0x2000;
+    }
+    if (stream->capacity == 512 && (stream->flags & 8) && (stream->flags & 0x400) == 0)
+        stream->capacity = 4096;
+    --stream->count;
+    return (unsigned char)*stream->cursor++;
+}
+

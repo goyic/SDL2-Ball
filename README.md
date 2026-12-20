@@ -159,9 +159,3 @@ The reconstruction code is published by its author under the MIT License; see
 itself, including its art, sounds and music, remains the property of its
 original authors and publisher, and no game assets are distributed here. If you
 plan to redistribute builds or the game files, check with the rights holders first.
-
-## Built by
-
-README.md: Claude Sonnet 5.5
-
-The Port: Gemini Helium
