@@ -150,7 +150,7 @@ Start with [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and
 
 - **DX-Ball** by Michael P. Welch, with 3D graphics by Seumas McNally, published by Longbow Digital Arts.
 - **Source reconstruction** by [N0zoM1z0](https://github.com/N0zoM1z0/dx-ball), built with AI coding agents and [REA](https://github.com/morluto/rea).
-- **SDL2 Linux port** by mert, AI-assisted.
+- **SDL2 Linux port** by AI.
 
 ## License
 
@@ -159,3 +159,8 @@ The reconstruction code is published by its author under the MIT License; see
 itself, including its art, sounds and music, remains the property of its
 original authors and publisher, and no game assets are distributed here. If you
 plan to redistribute builds or the game files, check with the rights holders first.
+
+## Built by
+
+README.md: Claude Sonnet 5.5\n
+The Port: Gemini Helium
