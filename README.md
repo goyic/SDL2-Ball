@@ -150,7 +150,7 @@ Start with [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and
 
 - **DX-Ball** by Michael P. Welch, with 3D graphics by Seumas McNally, published by Longbow Digital Arts.
 - **Source reconstruction** by [N0zoM1z0](https://github.com/N0zoM1z0/dx-ball), built with AI coding agents and [REA](https://github.com/morluto/rea).
-- **SDL2 Linux port** by AI.
+- **SDL2 Linux port** written by the AI coding agent agy, on top of N0zoM1z0's reconstruction.
 
 ## License
 
