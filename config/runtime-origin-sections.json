@@ -1,0 +1,2229 @@
+{
+  "target_sha256": "756da1ba09edce716d5bf8770320ca0d5ed4e525672b6bb605b9bdb4b88972ba",
+  "provider": {
+    "id": "ghidra",
+    "name": "Ghidra",
+    "version": "12.1.4"
+  },
+  "library": ".tools/msvc400/lib/libc.lib",
+  "library_sha256": "e5f0d0e6dd2e01dbb0005e9dd4764507b852ede9a824798f0970bc570966a7e3",
+  "byte_observation": {
+    "address": "0x00416610",
+    "size": 39136,
+    "evidence_id": "ev_c709f0f7ebf372bf89a419cba70fa6a08db03b6de34d5c13b625afa16360ab12"
+  },
+  "prior_binding_manifest": "config/crt-provenance.json",
+  "sections": [
+    {
+      "address": "0x416610",
+      "size": 334,
+      "member": "build\\intel\\st_obj\\memcpy.obj",
+      "member_header_offset": 859246,
+      "member_sha256": "00e7b42675e8828401ff6dfb4e47a74568a54d03ca8104a16a553f85d4bc4590",
+      "section_index": 1,
+      "entries": [
+        "0x00416610"
+      ],
+      "library_symbols": [
+        "_memcpy"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 859246,
+          "symbols": [
+            "_memcpy"
+          ]
+        },
+        {
+          "member_header_offset": 862174,
+          "symbols": [
+            "_memmove"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x4177f0",
+      "size": 232,
+      "member": "build\\intel\\st_obj\\mbscat.obj",
+      "member_header_offset": 549852,
+      "member_sha256": "51a67682875e8ff729a9a4c07eafa49b736553bd936a3a31d4796865a313c6cf",
+      "section_index": 1,
+      "entries": [
+        "0x004177F0",
+        "0x004177F8"
+      ],
+      "library_symbols": [
+        "__mbscpy",
+        "__mbscat"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 549852,
+          "symbols": [
+            "__mbscpy",
+            "__mbscat"
+          ]
+        },
+        {
+          "member_header_offset": 863678,
+          "symbols": [
+            "_strcpy",
+            "_strcat"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x417c40",
+      "size": 88,
+      "member": "build\\intel\\st_obj\\memset.obj",
+      "member_header_offset": 863198,
+      "member_sha256": "c030e747e4c5bbaab813a9961a3f35d17c01864d451b606eb992804e5bdfd805",
+      "section_index": 1,
+      "entries": [
+        "0x00417C40"
+      ],
+      "library_symbols": [
+        "_memset"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 863198,
+          "symbols": [
+            "_memset"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x4184a0",
+      "size": 53,
+      "member": "build\\intel\\st_obj\\trnsctrl.obj",
+      "member_header_offset": 187692,
+      "member_sha256": "206b02d6136285da3400a3bd57538a7ca3bee816d979cdd51753322d6ed350ce",
+      "section_index": 1,
+      "entries": [
+        "0x004184A0"
+      ],
+      "library_symbols": [
+        "?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 187692,
+          "symbols": [
+            "?_JumpToContinuation@@YGXPAXPAUEHRegistrationNode@@@Z"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x418c00",
+      "size": 79,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 1,
+      "entries": [
+        "0x00418C00"
+      ],
+      "library_symbols": [
+        "__ms_p5_test_fdiv"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 997722,
+          "symbols": [
+            "__ms_p5_test_fdiv"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419370",
+      "size": 17,
+      "member": "..\\build\\intel\\st_obj\\fpctrl.obj",
+      "member_header_offset": 987486,
+      "member_sha256": "2827238e074fd523c92059bbedfd244a840fd755fbfe9f832ce956e56cf4247c",
+      "section_index": 2,
+      "entries": [
+        "0x00419370"
+      ],
+      "library_symbols": [
+        "__statfp"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 987486,
+          "symbols": [
+            "__statfp"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419390",
+      "size": 18,
+      "member": "..\\build\\intel\\st_obj\\fpctrl.obj",
+      "member_header_offset": 987486,
+      "member_sha256": "2827238e074fd523c92059bbedfd244a840fd755fbfe9f832ce956e56cf4247c",
+      "section_index": 4,
+      "entries": [
+        "0x00419390"
+      ],
+      "library_symbols": [
+        "__clrfp"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 987486,
+          "symbols": [
+            "__clrfp"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x4193b0",
+      "size": 52,
+      "member": "..\\build\\intel\\st_obj\\fpctrl.obj",
+      "member_header_offset": 987486,
+      "member_sha256": "2827238e074fd523c92059bbedfd244a840fd755fbfe9f832ce956e56cf4247c",
+      "section_index": 6,
+      "entries": [
+        "0x004193B0"
+      ],
+      "library_symbols": [
+        "__ctrlfp"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 987486,
+          "symbols": [
+            "__ctrlfp"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419ca0",
+      "size": 50,
+      "member": "..\\build\\intel\\st_obj\\fpexcept.obj",
+      "member_header_offset": 1007150,
+      "member_sha256": "d11f8eb2b9227f854719fb09d9e92ff6cf81dade95d87e0e6f3dc131c27e9b40",
+      "section_index": 48,
+      "entries": [
+        "0x00419CA0"
+      ],
+      "library_symbols": [
+        "__errcode"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1007150,
+          "symbols": [
+            "__errcode"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419ce0",
+      "size": 57,
+      "member": "..\\build\\intel\\st_obj\\util.obj",
+      "member_header_offset": 1023362,
+      "member_sha256": "320f5fbd59aa7891fe1cfd13723bb021cd88c87b8bcfb680c46e9f22bf2964cf",
+      "section_index": 2,
+      "entries": [
+        "0x00419CE0"
+      ],
+      "library_symbols": [
+        "__set_exp"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1023362,
+          "symbols": [
+            "__set_exp"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419d20",
+      "size": 99,
+      "member": "..\\build\\intel\\st_obj\\util.obj",
+      "member_header_offset": 1023362,
+      "member_sha256": "320f5fbd59aa7891fe1cfd13723bb021cd88c87b8bcfb680c46e9f22bf2964cf",
+      "section_index": 10,
+      "entries": [
+        "0x00419D20"
+      ],
+      "library_symbols": [
+        "__sptype"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1023362,
+          "symbols": [
+            "__sptype"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419fa0",
+      "size": 57,
+      "member": "build\\intel\\st_obj\\_freebuf.obj",
+      "member_header_offset": 770212,
+      "member_sha256": "25d526086f6f4fe0960d32ef80d2de0e7abe22677651332811cbbf373246732b",
+      "section_index": 1,
+      "entries": [
+        "0x00419FA0"
+      ],
+      "library_symbols": [
+        "__freebuf"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 770212,
+          "symbols": [
+            "__freebuf"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d0e0",
+      "size": 100,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 2,
+      "entries": [
+        "0x0041D0E0"
+      ],
+      "library_symbols": [
+        "__ZeroTail"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__ZeroTail"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d270",
+      "size": 29,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 8,
+      "entries": [
+        "0x0041D270"
+      ],
+      "library_symbols": [
+        "__CopyMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__CopyMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d290",
+      "size": 15,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 10,
+      "entries": [
+        "0x0041D290"
+      ],
+      "library_symbols": [
+        "__FillZeroMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__FillZeroMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d2a0",
+      "size": 29,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 12,
+      "entries": [
+        "0x0041D2A0"
+      ],
+      "library_symbols": [
+        "__IsZeroMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__IsZeroMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d2c0",
+      "size": 173,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 14,
+      "entries": [
+        "0x0041D2C0"
+      ],
+      "library_symbols": [
+        "__ShrMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__ShrMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d600",
+      "size": 129,
+      "member": "build\\intel\\st_obj\\_fptostr.obj",
+      "member_header_offset": 124578,
+      "member_sha256": "517a63a3ecf5fc8673f3bd6fd227416a976fba2c07ae10d7b64e2089d4fc38ad",
+      "section_index": 1,
+      "entries": [
+        "0x0041D600"
+      ],
+      "library_symbols": [
+        "__fptostr"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 124578,
+          "symbols": [
+            "__fptostr"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d700",
+      "size": 187,
+      "member": "..\\build\\intel\\st_obj\\cfout.obj",
+      "member_header_offset": 929454,
+      "member_sha256": "048b479126518097c1a30b61a49796f6eb1da0853466de2f0f929b5cf5dd130e",
+      "section_index": 4,
+      "entries": [
+        "0x0041D700"
+      ],
+      "library_symbols": [
+        "___dtold"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 929454,
+          "symbols": [
+            "___dtold"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41dfd0",
+      "size": 36,
+      "member": "build\\intel\\st_obj\\strncpy.obj",
+      "member_header_offset": 867770,
+      "member_sha256": "dd327bbed43fa8903837d6d3efdc5ff8728ef7fe60c866be888a883bca4809c2",
+      "section_index": 1,
+      "entries": [
+        "0x0041DFD0"
+      ],
+      "library_symbols": [
+        "_strncpy"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 867770,
+          "symbols": [
+            "_strncpy"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e5c0",
+      "size": 35,
+      "member": "..\\build\\intel\\st_obj\\mantold.obj",
+      "member_header_offset": 943068,
+      "member_sha256": "3dade4ce96c8230eb6ab6a79ae61147e4ec598eb0edf68023fc93905d52d52b5",
+      "section_index": 1,
+      "entries": [
+        "0x0041E5C0"
+      ],
+      "library_symbols": [
+        "___addl"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 943068,
+          "symbols": [
+            "___addl"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e660",
+      "size": 62,
+      "member": "..\\build\\intel\\st_obj\\mantold.obj",
+      "member_header_offset": 943068,
+      "member_sha256": "3dade4ce96c8230eb6ab6a79ae61147e4ec598eb0edf68023fc93905d52d52b5",
+      "section_index": 5,
+      "entries": [
+        "0x0041E660"
+      ],
+      "library_symbols": [
+        "___shl_12"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 943068,
+          "symbols": [
+            "___shl_12"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e6a0",
+      "size": 54,
+      "member": "..\\build\\intel\\st_obj\\mantold.obj",
+      "member_header_offset": 943068,
+      "member_sha256": "3dade4ce96c8230eb6ab6a79ae61147e4ec598eb0edf68023fc93905d52d52b5",
+      "section_index": 7,
+      "entries": [
+        "0x0041E6A0"
+      ],
+      "library_symbols": [
+        "___shr_12"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 943068,
+          "symbols": [
+            "___shr_12"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41f490",
+      "size": 49,
+      "member": "build\\intel\\st_obj\\strncat.obj",
+      "member_header_offset": 867084,
+      "member_sha256": "db08b9363f6f680f9b0b2cd9ecf35a77604a93870521b28f07499ff9db067585",
+      "section_index": 1,
+      "entries": [
+        "0x0041F490"
+      ],
+      "library_symbols": [
+        "_strncat"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 867084,
+          "symbols": [
+            "_strncat"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41f590",
+      "size": 82,
+      "member": "build\\intel\\st_obj\\calloc.obj",
+      "member_header_offset": 351592,
+      "member_sha256": "adfc0dfe1175e2803d005168bb717db580516dafc0af6237f6f8f000a3607a16",
+      "section_index": 1,
+      "entries": [
+        "0x0041F590"
+      ],
+      "library_symbols": [
+        "_calloc"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 351592,
+          "symbols": [
+            "_calloc"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41f8c0",
+      "size": 21,
+      "member": "..\\build\\intel\\st_obj\\frnd.obj",
+      "member_header_offset": 988774,
+      "member_sha256": "106120b0627c164d872c58652e56693606a637ef0e3b300af7ad17345f5c0e83",
+      "section_index": 1,
+      "entries": [
+        "0x0041F8C0"
+      ],
+      "library_symbols": [
+        "__frnd"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 988774,
+          "symbols": [
+            "__frnd"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d150",
+      "size": 99,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 4,
+      "entries": [
+        "0x0041D150"
+      ],
+      "library_symbols": [
+        "__IncMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__IncMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e5f0",
+      "size": 102,
+      "member": "..\\build\\intel\\st_obj\\mantold.obj",
+      "member_header_offset": 943068,
+      "member_sha256": "3dade4ce96c8230eb6ab6a79ae61147e4ec598eb0edf68023fc93905d52d52b5",
+      "section_index": 3,
+      "entries": [
+        "0x0041E5F0"
+      ],
+      "library_symbols": [
+        "___add_12"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 943068,
+          "symbols": [
+            "___add_12"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41f990",
+      "size": 678,
+      "member": "..\\build\\intel\\st_obj\\tenpow.obj",
+      "member_header_offset": 948550,
+      "member_sha256": "3860fc23f4df67082209d5b6026c4654ce7f7de5601946beb4764de3f8704bf1",
+      "section_index": 1,
+      "entries": [
+        "0x0041F990"
+      ],
+      "library_symbols": [
+        "___ld12mul"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 948550,
+          "symbols": [
+            "___ld12mul"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41f8e0",
+      "size": 162,
+      "member": "..\\build\\intel\\st_obj\\ieeemisc.obj",
+      "member_header_offset": 1017722,
+      "member_sha256": "ff180c56e6a226abd30924be33a439aeb3d66b5cc23b63945aed4340cc9ba7a2",
+      "section_index": 16,
+      "entries": [
+        "0x0041F8E0"
+      ],
+      "library_symbols": [
+        "__fpclass"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1017722,
+          "symbols": [
+            "__fpclass"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419d90",
+      "size": 238,
+      "member": "..\\build\\intel\\st_obj\\util.obj",
+      "member_header_offset": 1023362,
+      "member_sha256": "320f5fbd59aa7891fe1cfd13723bb021cd88c87b8bcfb680c46e9f22bf2964cf",
+      "section_index": 12,
+      "entries": [
+        "0x00419D90"
+      ],
+      "library_symbols": [
+        "__decomp"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1023362,
+          "symbols": [
+            "__decomp"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d1c0",
+      "size": 172,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 6,
+      "entries": [
+        "0x0041D1C0"
+      ],
+      "library_symbols": [
+        "__RoundMan"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__RoundMan"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e6e0",
+      "size": 232,
+      "member": "..\\build\\intel\\st_obj\\mantold.obj",
+      "member_header_offset": 943068,
+      "member_sha256": "3dade4ce96c8230eb6ab6a79ae61147e4ec598eb0edf68023fc93905d52d52b5",
+      "section_index": 9,
+      "entries": [
+        "0x0041E6E0"
+      ],
+      "library_symbols": [
+        "___mtold12"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 943068,
+          "symbols": [
+            "___mtold12"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41d370",
+      "size": 459,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 16,
+      "entries": [
+        "0x0041D370"
+      ],
+      "library_symbols": [
+        "__ld12cvt"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 938166,
+          "symbols": [
+            "__ld12cvt"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x418510",
+      "size": 81,
+      "member": "build\\intel\\st_obj\\trnsctrl.obj",
+      "member_header_offset": 187692,
+      "member_sha256": "206b02d6136285da3400a3bd57538a7ca3bee816d979cdd51753322d6ed350ce",
+      "section_index": 8,
+      "entries": [
+        "0x00418510"
+      ],
+      "library_symbols": [
+        "?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 187692,
+          "symbols": [
+            "?_UnwindNestedFrames@@YGXPAUEHRegistrationNode@@PAUEHExceptionRecord@@@Z"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e1d0",
+      "size": 32,
+      "member": "build\\intel\\st_obj\\validate.obj",
+      "member_header_offset": 207158,
+      "member_sha256": "ad74830e9ec8afbc6c1a6afa0905536d3480e648dd1b7c8bf9a4b2b76d4400ff",
+      "section_index": 1,
+      "entries": [
+        "0x0041E1D0"
+      ],
+      "library_symbols": [
+        "?_ValidateRead@@YAHPBXI@Z"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 207158,
+          "symbols": [
+            "?_ValidateRead@@YAHPBXI@Z"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e1f0",
+      "size": 32,
+      "member": "build\\intel\\st_obj\\validate.obj",
+      "member_header_offset": 207158,
+      "member_sha256": "ad74830e9ec8afbc6c1a6afa0905536d3480e648dd1b7c8bf9a4b2b76d4400ff",
+      "section_index": 3,
+      "entries": [
+        "0x0041E1F0"
+      ],
+      "library_symbols": [
+        "?_ValidateWrite@@YAHPAXI@Z"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 207158,
+          "symbols": [
+            "?_ValidateWrite@@YAHPAXI@Z"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41e210",
+      "size": 27,
+      "member": "build\\intel\\st_obj\\validate.obj",
+      "member_header_offset": 207158,
+      "member_sha256": "ad74830e9ec8afbc6c1a6afa0905536d3480e648dd1b7c8bf9a4b2b76d4400ff",
+      "section_index": 5,
+      "entries": [
+        "0x0041E210"
+      ],
+      "library_symbols": [
+        "?_ValidateExecute@@YAHP6GHXZ@Z"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 207158,
+          "symbols": [
+            "?_ValidateExecute@@YAHP6GHXZ@Z"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419560",
+      "size": 876,
+      "member": "..\\build\\intel\\st_obj\\fpexcept.obj",
+      "member_header_offset": 1007150,
+      "member_sha256": "d11f8eb2b9227f854719fb09d9e92ff6cf81dade95d87e0e6f3dc131c27e9b40",
+      "section_index": 38,
+      "entries": [
+        "0x00419560"
+      ],
+      "library_symbols": [
+        "__raise_exc"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1007150,
+          "symbols": [
+            "__raise_exc"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x41fd70",
+      "size": 111,
+      "member": "build\\intel\\st_obj\\realloc.obj",
+      "member_header_offset": 360302,
+      "member_sha256": "a501cb34e0c00b20c5bf69128ba4bf24b1928b0c3eff89a551fa5f4739743db3",
+      "section_index": 1,
+      "entries": [
+        "0x0041FD70"
+      ],
+      "library_symbols": [
+        "_realloc"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 360302,
+          "symbols": [
+            "_realloc"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x419c40",
+      "size": 42,
+      "member": "..\\build\\intel\\st_obj\\fpexcept.obj",
+      "member_header_offset": 1007150,
+      "member_sha256": "d11f8eb2b9227f854719fb09d9e92ff6cf81dade95d87e0e6f3dc131c27e9b40",
+      "section_index": 44,
+      "entries": [
+        "0x00419C40"
+      ],
+      "library_symbols": [
+        "__set_errno"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 1007150,
+          "symbols": [
+            "__set_errno"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x0041BBE0",
+      "size": 33,
+      "member": "build\\intel\\st_obj\\frame.obj",
+      "member_header_offset": 192092,
+      "member_sha256": "ca4c0732d0860a9f0dbc519f91888999cccb47dc96c99b35572057193dfd462b",
+      "section_index": 28,
+      "entries": [
+        "0x0041BBE0"
+      ],
+      "library_symbols": [
+        "?AdjustPointer@@YAPAXPAXABUPMD@@@Z"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041C680",
+      "size": 95,
+      "member": "build\\intel\\st_obj\\mbctype.obj",
+      "member_header_offset": 564852,
+      "member_sha256": "5e627ed9d7606a78aacc8d2495782bd45bcf9d107b60d18ee177ce8115d4493a",
+      "section_index": 6,
+      "entries": [
+        "0x0041C680"
+      ],
+      "library_symbols": [
+        "_CPtoLCID"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041AC40",
+      "size": 44,
+      "member": "build\\intel\\st_obj\\aw_cmp.obj",
+      "member_header_offset": 605934,
+      "member_sha256": "80376eac5845443b3f025b7d38e98e0e604a744b5aee294dcd94fdb5f0d53fc4",
+      "section_index": 10,
+      "entries": [
+        "0x0041AC40"
+      ],
+      "library_symbols": [
+        "_strncnt"
+      ],
+      "byte_identical_alternatives": [
+        {
+          "member_header_offset": 605934,
+          "symbols": [
+            "_strncnt"
+          ]
+        },
+        {
+          "member_header_offset": 614898,
+          "symbols": [
+            "_strncnt"
+          ]
+        }
+      ]
+    },
+    {
+      "address": "0x0041CF90",
+      "size": 161,
+      "member": "..\\build\\intel\\st_obj\\ieee87.obj",
+      "member_header_offset": 992334,
+      "member_sha256": "de4e1b27708b9bde2a085781ab36aeb387997893bca55a34dd5ce809cf083b1e",
+      "section_index": 11,
+      "entries": [
+        "0x0041CF90"
+      ],
+      "library_symbols": [
+        "__abstract_cw"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041D040",
+      "size": 141,
+      "member": "..\\build\\intel\\st_obj\\ieee87.obj",
+      "member_header_offset": 992334,
+      "member_sha256": "de4e1b27708b9bde2a085781ab36aeb387997893bca55a34dd5ce809cf083b1e",
+      "section_index": 13,
+      "entries": [
+        "0x0041D040"
+      ],
+      "library_symbols": [
+        "__hw_cw"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041FDE0",
+      "size": 21,
+      "member": "build\\intel\\st_obj\\msize.obj",
+      "member_header_offset": 359880,
+      "member_sha256": "cfdfb2fb96b726251697cfda6c0bc49f2a2a74ded76ed420d8a00761358d06b3",
+      "section_index": 1,
+      "entries": [
+        "0x0041FDE0"
+      ],
+      "library_symbols": [
+        "__msize"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041F7E0",
+      "size": 121,
+      "member": "build\\intel\\st_obj\\onexit.obj",
+      "member_header_offset": 672316,
+      "member_sha256": "430d5eb08eb800cca90935afdae880f18572cb22c2e1f80f4635bca482ed49c1",
+      "section_index": 2,
+      "entries": [
+        "0x0041F7E0"
+      ],
+      "library_symbols": [
+        "__onexit"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041F860",
+      "size": 19,
+      "member": "build\\intel\\st_obj\\onexit.obj",
+      "member_header_offset": 672316,
+      "member_sha256": "430d5eb08eb800cca90935afdae880f18572cb22c2e1f80f4635bca482ed49c1",
+      "section_index": 4,
+      "entries": [
+        "0x0041F860"
+      ],
+      "library_symbols": [
+        "_atexit"
+      ],
+      "byte_identical_alternatives": []
+    },
+    {
+      "address": "0x0041BF10",
+      "size": 58,
+      "member": "build\\intel\\st_obj\\ismbbyte.obj",
+      "member_header_offset": 552266,
+      "member_sha256": "2dce078339041d203628e259967565e3211d666d5b492b75f116dda494886644",
+      "section_index": 23,
+      "entries": [
+        "0x0041BF10"
+      ]
+    },
+    {
+      "address": "0x0041C6E0",
+      "size": 44,
+      "member": "build\\intel\\st_obj\\mbctype.obj",
+      "member_header_offset": 564852,
+      "member_sha256": "5e627ed9d7606a78aacc8d2495782bd45bcf9d107b60d18ee177ce8115d4493a",
+      "section_index": 8,
+      "entries": [
+        "0x0041C6E0"
+      ]
+    },
+    {
+      "address": "0x0041C0D0",
+      "size": 466,
+      "member": "build\\intel\\st_obj\\stdargv.obj",
+      "member_header_offset": 734972,
+      "member_sha256": "6b77bed943b6489d787d43a36cd2ca47ba8a88c362fbe117cdecf9c05281dd99",
+      "section_index": 4,
+      "entries": [
+        "0x0041C0D0"
+      ]
+    },
+    {
+      "address": "0x0041BEF0",
+      "size": 18,
+      "member": "build\\intel\\st_obj\\ismbbyte.obj",
+      "member_header_offset": 552266,
+      "member_sha256": "2dce078339041d203628e259967565e3211d666d5b492b75f116dda494886644",
+      "section_index": 17,
+      "entries": [
+        "0x0041BEF0"
+      ]
+    },
+    {
+      "address": "0x0041CF30",
+      "size": 63,
+      "member": "..\\build\\intel\\st_obj\\ieee87.obj",
+      "member_header_offset": 992334,
+      "member_sha256": "de4e1b27708b9bde2a085781ab36aeb387997893bca55a34dd5ce809cf083b1e",
+      "section_index": 5,
+      "entries": [
+        "0x0041CF30"
+      ]
+    },
+    {
+      "address": "0x0041CF70",
+      "size": 24,
+      "member": "..\\build\\intel\\st_obj\\ieee87.obj",
+      "member_header_offset": 992334,
+      "member_sha256": "de4e1b27708b9bde2a085781ab36aeb387997893bca55a34dd5ce809cf083b1e",
+      "section_index": 7,
+      "entries": [
+        "0x0041CF70"
+      ]
+    },
+    {
+      "address": "0x00418BE0",
+      "size": 19,
+      "member": "build\\intel\\st_obj\\fp8.obj",
+      "member_header_offset": 755740,
+      "member_sha256": "7dd11508ac3eb0a2df0bb0bb5b9c5bbed10cd0c1a0ed832ac395a9e6e215329a",
+      "section_index": 1,
+      "entries": [
+        "0x00418BE0"
+      ]
+    },
+    {
+      "address": "0x0041A9A0",
+      "size": 102,
+      "member": "build\\intel\\st_obj\\dosmap.obj",
+      "member_header_offset": 162046,
+      "member_sha256": "448da77d9bdd8a41608c7dd841ad68510f30d5b911bb968d299174924b946ebc",
+      "section_index": 2,
+      "entries": [
+        "0x0041A9A0"
+      ],
+      "library_symbols": [
+        "__dosmaperr"
+      ]
+    },
+    {
+      "address": "0x004183AC",
+      "size": 238,
+      "member": "build\\intel\\st_obj\\exsup.obj",
+      "member_header_offset": 595672,
+      "member_sha256": "1b5106b67ce8c9b7e9668d096890209d45c5ddbc0e492c229f606ef89392bce4",
+      "section_index": 1,
+      "entries": [
+        "0x004183AC",
+        "0x004183EE",
+        "0x00418456",
+        "0x00418479",
+        "0x00418482"
+      ],
+      "library_symbols": [
+        "__global_unwind2",
+        "__unwind_handler",
+        "__local_unwind2",
+        "__abnormal_termination",
+        "__NLG_Notify1",
+        "__NLG_Notify"
+      ]
+    },
+    {
+      "address": "0x0041F450",
+      "size": 49,
+      "member": "build\\intel\\st_obj\\winsig.obj",
+      "member_header_offset": 700196,
+      "member_sha256": "929774b693b91bf5abddbf7bab23aee8a730f955be53a02fff1cc48ee10beabc",
+      "section_index": 8,
+      "entries": [
+        "0x0041F450"
+      ],
+      "library_symbols": [
+        "_siglookup"
+      ]
+    },
+    {
+      "address": "0x0041D540",
+      "size": 24,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 18,
+      "entries": [
+        "0x0041D540"
+      ],
+      "library_symbols": [
+        "__ld12tod"
+      ]
+    },
+    {
+      "address": "0x0041D560",
+      "size": 24,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 20,
+      "entries": [
+        "0x0041D560"
+      ],
+      "library_symbols": [
+        "__ld12tof"
+      ]
+    },
+    {
+      "address": "0x0041FC40",
+      "size": 123,
+      "member": "..\\build\\intel\\st_obj\\tenpow.obj",
+      "member_header_offset": 948550,
+      "member_sha256": "3860fc23f4df67082209d5b6026c4654ce7f7de5601946beb4764de3f8704bf1",
+      "section_index": 3,
+      "entries": [
+        "0x0041FC40"
+      ],
+      "library_symbols": [
+        "___multtenpow12"
+      ]
+    },
+    {
+      "address": "0x0041CA30",
+      "size": 458,
+      "member": "..\\build\\intel\\st_obj\\87disp.obj",
+      "member_header_offset": 958476,
+      "member_sha256": "10e2b7a526726800a2652d58f3f1074d8a85904968f79300d7b74ce9dfafe868",
+      "section_index": 1,
+      "entries": [
+        "0x0041CA30",
+        "0x0041CA97",
+        "0x0041CB3B",
+        "0x0041CBD6",
+        "0x0041CBF3"
+      ],
+      "library_symbols": [
+        "__trandisp1",
+        "__trandisp2"
+      ]
+    },
+    {
+      "address": "0x004193F0",
+      "size": 91,
+      "member": "..\\build\\intel\\st_obj\\fpctrl.obj",
+      "member_header_offset": 987486,
+      "member_sha256": "2827238e074fd523c92059bbedfd244a840fd755fbfe9f832ce956e56cf4247c",
+      "section_index": 8,
+      "entries": [
+        "0x004193F0"
+      ],
+      "library_symbols": [
+        "__set_statfp"
+      ]
+    },
+    {
+      "address": "0x0041E540",
+      "size": 127,
+      "member": "..\\build\\intel\\st_obj\\powhlp.obj",
+      "member_header_offset": 995994,
+      "member_sha256": "54c3f465ac8af07b7ba02a2b331b59e5fbae457fe32b494178d5504872c8905c",
+      "section_index": 4,
+      "entries": [
+        "0x0041E540"
+      ],
+      "library_symbols": [
+        "__d_inttype"
+      ]
+    },
+    {
+      "address": "0x00417FF0",
+      "size": 77,
+      "member": "build\\intel\\st_obj\\access.obj",
+      "member_header_offset": 160022,
+      "member_sha256": "d52a9ec40361a87add9b2eff5dcf3e6f360200913336267bc64265ebdab637c0",
+      "section_index": 1,
+      "entries": [
+        "0x00417FF0"
+      ],
+      "library_symbols": [
+        "__access"
+      ]
+    },
+    {
+      "address": "0x0041BC10",
+      "size": 72,
+      "member": "build\\intel\\st_obj\\lowhelpr.obj",
+      "member_header_offset": 191224,
+      "member_sha256": "9b6fd0fba7d75a82c1ab8066dc6f31282fc24b19101db53b861a51a82f1b1aed",
+      "section_index": 1,
+      "entries": [
+        "0x0041BC10"
+      ],
+      "library_symbols": [
+        "__CallSettingFrame@12"
+      ]
+    },
+    {
+      "address": "0x0041C71C",
+      "size": 224,
+      "member": "build\\intel\\st_obj\\exsup3.obj",
+      "member_header_offset": 597250,
+      "member_sha256": "f0f13c89d335646b341b1a7411134c6888cc783b12b6c58f116deaf4ddbe72b6",
+      "section_index": 1,
+      "entries": [
+        "0x0041C7E1"
+      ],
+      "library_symbols": [
+        "__except_handler3",
+        "__seh_longjmp_unwind@4"
+      ]
+    },
+    {
+      "address": "0x0041E2F0",
+      "size": 584,
+      "member": "..\\build\\intel\\st_obj\\powhlp.obj",
+      "member_header_offset": 995994,
+      "member_sha256": "54c3f465ac8af07b7ba02a2b331b59e5fbae457fe32b494178d5504872c8905c",
+      "section_index": 1,
+      "entries": [
+        "0x0041E2F0"
+      ],
+      "library_symbols": [
+        "__powhlp"
+      ]
+    },
+    {
+      "address": "0x004198D0",
+      "size": 704,
+      "member": "..\\build\\intel\\st_obj\\fpexcept.obj",
+      "member_header_offset": 1007150,
+      "member_sha256": "d11f8eb2b9227f854719fb09d9e92ff6cf81dade95d87e0e6f3dc131c27e9b40",
+      "section_index": 40,
+      "entries": [
+        "0x004198D0"
+      ],
+      "library_symbols": [
+        "__handle_exc"
+      ]
+    },
+    {
+      "address": "0x00418C50",
+      "size": 278,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 4,
+      "library_symbols": [
+        "__ms_p5_mp_test_fdiv"
+      ],
+      "entries": [
+        "0x00418C50"
+      ]
+    },
+    {
+      "address": "0x00418E40",
+      "size": 23,
+      "member": "..\\build\\intel\\st_obj\\cvt.obj",
+      "member_header_offset": 931484,
+      "member_sha256": "b43882613f7cbc6e99f313333a80ceaa20a5df788a20fdc76f8b22c0c1ed1aa9",
+      "section_index": 6,
+      "library_symbols": [
+        "__positive"
+      ],
+      "entries": []
+    },
+    {
+      "size": 89,
+      "member": "..\\build\\intel\\st_obj\\cvt.obj",
+      "member_header_offset": 931484,
+      "member_sha256": "b43882613f7cbc6e99f313333a80ceaa20a5df788a20fdc76f8b22c0c1ed1aa9",
+      "section_index": 4,
+      "library_symbols": [
+        "__cropzeros"
+      ],
+      "address": "0x00418DE0",
+      "entries": []
+    }
+  ],
+  "limitations": [
+    "Whole code sections prove bounded library provenance; they do not promote maintained source, exact units or semantic cases.",
+    "Imported function sizes and code/data boundaries are not overwritten by section sizes.",
+    "Byte-identical memcpy/memmove and narrow/multibyte string aliases retain name ambiguity.",
+    "Every applied binding comes from the reviewed prior CRT map or this section\u2019s defined symbols; diagnostic inferred bindings are not accepted.",
+    "Cross-section bindings use only external symbol definitions from earlier fully verified sections. Later sections and candidate-derived relocation addresses are not binding authorities.",
+    "Additional sections are ordered by dependency. Complete equality corroborates pinned-library origin, not unique original library flags, alias spelling, source recovery or new configured exact functions.",
+    "Named PE import bindings are verified against the actual DLL/name/IAT cell. Forwarding thunks require their complete FF25 operand and retained REA byte or callee-body evidence; no SDK implementation or execution is claimed.",
+    "COFF stdcall spellings identify library references, not unique original source aliases or hardware/API success behavior.",
+    "Complete data definitions require either multiple independently established same-section symbols or a unique full initialized symbol as a discovery seed, followed by all bytes and relocations. Zero-only searches and inferred candidate addresses never establish placement.",
+    "Prior CRT entry exports become available only after their whole single-function sections pass against retained original bytes with the original reviewed relocation map."
+  ],
+  "import_bindings": [
+    {
+      "symbol": "__imp__IsBadCodePtr@4",
+      "dll": "KERNEL32.dll",
+      "name": "IsBadCodePtr",
+      "cell": "0x441244",
+      "kind": "iat",
+      "address": "0x441244"
+    },
+    {
+      "symbol": "__imp__IsBadReadPtr@8",
+      "dll": "KERNEL32.dll",
+      "name": "IsBadReadPtr",
+      "cell": "0x44124c",
+      "kind": "iat",
+      "address": "0x44124c"
+    },
+    {
+      "symbol": "__imp__IsBadWritePtr@8",
+      "dll": "KERNEL32.dll",
+      "name": "IsBadWritePtr",
+      "cell": "0x441248",
+      "kind": "iat",
+      "address": "0x441248"
+    },
+    {
+      "symbol": "__imp__RaiseException@16",
+      "dll": "KERNEL32.dll",
+      "name": "RaiseException",
+      "cell": "0x44133c",
+      "kind": "iat",
+      "address": "0x44133c"
+    },
+    {
+      "symbol": "_RtlUnwind@16",
+      "dll": "KERNEL32.dll",
+      "name": "RtlUnwind",
+      "cell": "0x4412c4",
+      "kind": "jump_thunk",
+      "address": "0x41fee6"
+    },
+    {
+      "symbol": "__imp__HeapReAlloc@16",
+      "dll": "KERNEL32.dll",
+      "name": "HeapReAlloc",
+      "cell": "0x441278",
+      "kind": "iat",
+      "address": "0x441278"
+    },
+    {
+      "symbol": "__imp__MultiByteToWideChar@24",
+      "dll": "KERNEL32.dll",
+      "name": "MultiByteToWideChar",
+      "cell": "0x44130c",
+      "address": "0x44130c",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetLastError@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetLastError",
+      "cell": "0x441320",
+      "address": "0x441320",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__WideCharToMultiByte@32",
+      "dll": "KERNEL32.dll",
+      "name": "WideCharToMultiByte",
+      "cell": "0x441304",
+      "address": "0x441304",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetFileAttributesA@4",
+      "dll": "KERNEL32.dll",
+      "name": "GetFileAttributesA",
+      "cell": "0x4412c0",
+      "address": "0x4412c0",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__SetUnhandledExceptionFilter@4",
+      "dll": "KERNEL32.dll",
+      "name": "SetUnhandledExceptionFilter",
+      "cell": "0x441254",
+      "address": "0x441254",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__CloseHandle@4",
+      "dll": "KERNEL32.dll",
+      "name": "CloseHandle",
+      "cell": "0x441264",
+      "address": "0x441264",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetProcAddress@8",
+      "dll": "KERNEL32.dll",
+      "name": "GetProcAddress",
+      "cell": "0x441338",
+      "address": "0x441338",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__LoadLibraryA@4",
+      "dll": "KERNEL32.dll",
+      "name": "LoadLibraryA",
+      "cell": "0x441330",
+      "address": "0x441330",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__HeapCreate@12",
+      "dll": "KERNEL32.dll",
+      "name": "HeapCreate",
+      "cell": "0x441328",
+      "address": "0x441328",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__HeapSize@12",
+      "dll": "KERNEL32.dll",
+      "name": "HeapSize",
+      "cell": "0x441274",
+      "address": "0x441274",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__SetEndOfFile@4",
+      "dll": "KERNEL32.dll",
+      "name": "SetEndOfFile",
+      "cell": "0x441250",
+      "address": "0x441250",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__FlushFileBuffers@4",
+      "dll": "KERNEL32.dll",
+      "name": "FlushFileBuffers",
+      "cell": "0x441260",
+      "address": "0x441260",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetFileType@4",
+      "dll": "KERNEL32.dll",
+      "name": "GetFileType",
+      "cell": "0x4412f8",
+      "address": "0x4412f8",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__CreateFileA@28",
+      "dll": "KERNEL32.dll",
+      "name": "CreateFileA",
+      "cell": "0x44127c",
+      "address": "0x44127c",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetStartupInfoA@4",
+      "dll": "KERNEL32.dll",
+      "name": "GetStartupInfoA",
+      "cell": "0x44132c",
+      "address": "0x44132c",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetStdHandle@4",
+      "dll": "KERNEL32.dll",
+      "name": "GetStdHandle",
+      "cell": "0x4412f4",
+      "address": "0x4412f4",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__SetHandleCount@4",
+      "dll": "KERNEL32.dll",
+      "name": "SetHandleCount",
+      "cell": "0x4412fc",
+      "address": "0x4412fc",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__SetFilePointer@16",
+      "dll": "KERNEL32.dll",
+      "name": "SetFilePointer",
+      "cell": "0x4412f0",
+      "address": "0x4412f0",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__SetStdHandle@8",
+      "dll": "KERNEL32.dll",
+      "name": "SetStdHandle",
+      "cell": "0x4412e0",
+      "address": "0x4412e0",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__ReadFile@20",
+      "dll": "KERNEL32.dll",
+      "name": "ReadFile",
+      "cell": "0x441298",
+      "address": "0x441298",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__WriteFile@20",
+      "dll": "KERNEL32.dll",
+      "name": "WriteFile",
+      "cell": "0x441310",
+      "address": "0x441310",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetCPInfo@8",
+      "dll": "KERNEL32.dll",
+      "name": "GetCPInfo",
+      "cell": "0x4412d0",
+      "address": "0x4412d0",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetACP@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetACP",
+      "cell": "0x4412dc",
+      "address": "0x4412dc",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetOEMCP@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetOEMCP",
+      "cell": "0x4412bc",
+      "address": "0x4412bc",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetModuleFileNameA@12",
+      "dll": "KERNEL32.dll",
+      "name": "GetModuleFileNameA",
+      "cell": "0x4412d8",
+      "address": "0x4412d8",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetCommandLineA@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetCommandLineA",
+      "cell": "0x441324",
+      "address": "0x441324",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__FreeEnvironmentStringsA@4",
+      "dll": "KERNEL32.dll",
+      "name": "FreeEnvironmentStringsA",
+      "cell": "0x4412d4",
+      "address": "0x4412d4",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__FreeEnvironmentStringsW@4",
+      "dll": "KERNEL32.dll",
+      "name": "FreeEnvironmentStringsW",
+      "cell": "0x4412cc",
+      "address": "0x4412cc",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetEnvironmentStrings@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetEnvironmentStrings",
+      "cell": "0x4412e8",
+      "address": "0x4412e8",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetEnvironmentStringsW@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetEnvironmentStringsW",
+      "cell": "0x4412c8",
+      "address": "0x4412c8",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__LCMapStringA@24",
+      "dll": "KERNEL32.dll",
+      "name": "LCMapStringA",
+      "cell": "0x441308",
+      "address": "0x441308",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__LCMapStringW@24",
+      "dll": "KERNEL32.dll",
+      "name": "LCMapStringW",
+      "cell": "0x441300",
+      "address": "0x441300",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetStringTypeA@20",
+      "dll": "KERNEL32.dll",
+      "name": "GetStringTypeA",
+      "cell": "0x44125c",
+      "address": "0x44125c",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetStringTypeW@16",
+      "dll": "KERNEL32.dll",
+      "name": "GetStringTypeW",
+      "cell": "0x441258",
+      "address": "0x441258",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__UnhandledExceptionFilter@4",
+      "dll": "KERNEL32.dll",
+      "name": "UnhandledExceptionFilter",
+      "cell": "0x4412ec",
+      "address": "0x4412ec",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetVersion@0",
+      "dll": "KERNEL32.dll",
+      "name": "GetVersion",
+      "cell": "0x441334",
+      "address": "0x441334",
+      "kind": "iat"
+    },
+    {
+      "symbol": "__imp__GetModuleHandleA@4",
+      "dll": "KERNEL32.dll",
+      "name": "GetModuleHandleA",
+      "cell": "0x4412e4",
+      "address": "0x4412e4",
+      "kind": "iat"
+    }
+  ],
+  "import_thunks": [
+    {
+      "address": "0x416600",
+      "size": 6,
+      "dll": "DDRAW.dll",
+      "name": "DirectDrawCreate",
+      "cell": "0x44122c",
+      "evidence_path": ".analysis/rea/runs/2026-10-10T09-54-48.050Z-requests-141774/00-read_bytes.json",
+      "evidence_id": "ev_3597b5834cfe1492671d77296cc122baf817aaa5d4b565180b3d4735a12ee517",
+      "evidence_facet": "bytes"
+    },
+    {
+      "address": "0x416606",
+      "size": 6,
+      "dll": "DSOUND.dll",
+      "name": "DirectSoundCreate",
+      "cell": "0x441234",
+      "evidence_path": ".analysis/rea/runs/2026-10-07T16-15-32.551Z-interactive-3807439/00-analyze_function.json",
+      "evidence_id": "ev_0c19fd7b02df4709514364206dec7df270a537b02ffbdda25a57516fcd78ce1f",
+      "evidence_facet": "callee"
+    },
+    {
+      "address": "0x41fee6",
+      "size": 6,
+      "dll": "KERNEL32.dll",
+      "name": "RtlUnwind",
+      "cell": "0x4412c4",
+      "evidence_path": ".analysis/rea/runs/2026-10-09T17-33-35.918Z-rea-runtime-requests-1477421/00-read_bytes.json",
+      "evidence_id": "ev_c709f0f7ebf372bf89a419cba70fa6a08db03b6de34d5c13b625afa16360ab12",
+      "evidence_facet": "bytes"
+    }
+  ],
+  "verify_prior_definitions": true,
+  "data_sections": [
+    {
+      "address": "0x4230ac",
+      "size": 72,
+      "member": "build\\intel\\st_obj\\crt0dat.obj",
+      "member_header_offset": 720672,
+      "member_sha256": "39f0367c946b5ee25bc877c0115457d8ac0b91d0b509873bff1f3d1beb09294b",
+      "section_index": 1,
+      "basis": {
+        "kind": "established_symbols",
+        "symbols": [
+          "__exitflag",
+          "__C_Termination_Done"
+        ]
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-10T21-18-21.181Z-requests-1227282/00-read_bytes.json",
+      "evidence_id": "ev_1bd03ba587bf4cb8cb739d2e1ec4fd40ea4aabd9238dbe9fc0f4136976870bc0"
+    },
+    {
+      "address": "0x423670",
+      "size": 522,
+      "member": "build\\intel\\st_obj\\ctype.obj",
+      "member_header_offset": 623368,
+      "member_sha256": "442972f351472321229086dd80e7b4173dd309911ec369d61a116a363e0efbc1",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_symbol",
+        "symbol": "__ctype",
+        "size": 514
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-10T21-20-56.653Z-ctype-requests-1233305/00-read_bytes.json",
+      "evidence_id": "ev_84b9961d1896477a16328bb23a2f1fe39d45cf14bdf71e35bafc0536fae3fe6b"
+    },
+    {
+      "address": "0x423948",
+      "size": 536,
+      "member": "build\\intel\\st_obj\\mbctype.obj",
+      "member_header_offset": 564852,
+      "member_sha256": "5e627ed9d7606a78aacc8d2495782bd45bcf9d107b60d18ee177ce8115d4493a",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T01-44-56.302Z-mbctype-requests-1546819/00-read_bytes.json",
+      "evidence_id": "ev_104ef247786de4c59b88d8fe5100bd85eda25345a62adc1dd1d224263a7e1ada"
+    },
+    {
+      "address": "0x4234d8",
+      "size": 360,
+      "member": "build\\intel\\st_obj\\dosmap.obj",
+      "member_header_offset": 162046,
+      "member_sha256": "448da77d9bdd8a41608c7dd841ad68510f30d5b911bb968d299174924b946ebc",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/00-read_bytes.json",
+      "evidence_id": "ev_e5aea1b1fa43f15168514e949432e327c43794b19fce1f23c2a86fd6067c9f5c"
+    },
+    {
+      "address": "0x4230f8",
+      "size": 16,
+      "member": "build\\intel\\st_obj\\exsup.obj",
+      "member_header_offset": 595672,
+      "member_sha256": "1b5106b67ce8c9b7e9668d096890209d45c5ddbc0e492c229f606ef89392bce4",
+      "section_index": 2,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/01-read_bytes.json",
+      "evidence_id": "ev_f6415208d2a1c235a2ac4426f9c21bd49049b4ae614c948cce0483dac649f761"
+    },
+    {
+      "address": "0x4238b0",
+      "size": 140,
+      "member": "build\\intel\\st_obj\\winxfltr.obj",
+      "member_header_offset": 703544,
+      "member_sha256": "ea624a48618d35bc2b010ef7f7575c96ffddee86e119aa8cadd1e6d7216de817",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/02-read_bytes.json",
+      "evidence_id": "ev_52e713e5bcde600b7643a6e5ee45d8eb530d5c3c4f67aad38f1c78b56197a0df"
+    },
+    {
+      "address": "0x424390",
+      "size": 700,
+      "member": "..\\build\\intel\\st_obj\\constpow.obj",
+      "member_header_offset": 930530,
+      "member_sha256": "4ce10e60400e5416df3579203d22a99eaadddbb4888b3c6d7156deda504ece81",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/03-read_bytes.json",
+      "evidence_id": "ev_b739e7f968490a9c85dd91573b9bbbacf7d8361d44ac9c31cd884e82c2395dac"
+    },
+    {
+      "address": "0x423fe8",
+      "size": 48,
+      "member": "..\\build\\intel\\st_obj\\intrncvt.obj",
+      "member_header_offset": 938166,
+      "member_sha256": "c58c0d35eee20e79bc475e893d8e90da202b2a9e2b0d9e3a54697f705f0fac3e",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/04-read_bytes.json",
+      "evidence_id": "ev_d7232432834b594d332edd39a56ef7400ba45fdd9a525df682a8746c5b27b6d6"
+    },
+    {
+      "address": "0x423ec0",
+      "size": 45,
+      "member": "..\\build\\intel\\st_obj\\87disp.obj",
+      "member_header_offset": 958476,
+      "member_sha256": "10e2b7a526726800a2652d58f3f1074d8a85904968f79300d7b74ce9dfafe868",
+      "section_index": 2,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/05-read_bytes.json",
+      "evidence_id": "ev_8a4945d8e2f49f103a8fc78dd1599b09dabab1148850f6d21cd4859b4058353c"
+    },
+    {
+      "address": "0x423300",
+      "size": 28,
+      "member": "..\\build\\intel\\st_obj\\fpctrl.obj",
+      "member_header_offset": 987486,
+      "member_sha256": "2827238e074fd523c92059bbedfd244a840fd755fbfe9f832ce956e56cf4247c",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/06-read_bytes.json",
+      "evidence_id": "ev_66aa1322a858a191614d02a83244b60341e2f2c1c3df0fe3af7588aeba2e96f7"
+    },
+    {
+      "address": "0x420218",
+      "size": 24,
+      "member": "..\\build\\intel\\st_obj\\powhlp.obj",
+      "member_header_offset": 995994,
+      "member_sha256": "54c3f465ac8af07b7ba02a2b331b59e5fbae457fe32b494178d5504872c8905c",
+      "section_index": 2,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/07-read_bytes.json",
+      "evidence_id": "ev_621412c853cfebd7016b3258f175d29d443842776153617aebb56a5291d9f2e5"
+    },
+    {
+      "address": "0x4234a8",
+      "size": 40,
+      "member": "..\\build\\intel\\st_obj\\util.obj",
+      "member_header_offset": 1023362,
+      "member_sha256": "320f5fbd59aa7891fe1cfd13723bb021cd88c87b8bcfb680c46e9f22bf2964cf",
+      "section_index": 1,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T04-22-27.565Z-requests-1705272/08-read_bytes.json",
+      "evidence_id": "ev_a01dd8e3af7a0724988d78b5474a52f88d81a656c93042dd541e84a26c621f19"
+    },
+    {
+      "address": "0x423194",
+      "size": 17,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 5,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/00-read_bytes.json",
+      "evidence_id": "ev_2b34bed4607f1a6d797440f2c1af88260a9c9933ad7a9931331016d1f7ab6131"
+    },
+    {
+      "address": "0x4231a8",
+      "size": 22,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 6,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/01-read_bytes.json",
+      "evidence_id": "ev_f3343f5d4488ca22cb451eb28fd42a683e02cf5a7b1f2bc628c7cc85c0ce19ef"
+    },
+    {
+      "address": "0x4231c0",
+      "size": 18,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 7,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/02-read_bytes.json",
+      "evidence_id": "ev_2bc8fe6d76b3229389ea91cc0ccb383f24e1bcb14777dda9baed5255ad0035f3"
+    },
+    {
+      "address": "0x4231d4",
+      "size": 23,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 8,
+      "basis": {
+        "kind": "unique_initialized_section"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/03-read_bytes.json",
+      "evidence_id": "ev_a08eb7360c741e002ec9271267223a7035da7e1e6aed18474ca27e2d498adddf"
+    },
+    {
+      "address": "0x4231ec",
+      "size": 9,
+      "member": "..\\build\\intel\\st_obj\\testfdiv.obj",
+      "member_header_offset": 997722,
+      "member_sha256": "ba7e32f4909af498435d8d48bb567aab92221d3a55f0ce2d4b7ecf4cf3eb7e7b",
+      "section_index": 9,
+      "basis": {
+        "kind": "unique_initialized_string",
+        "symbol": "??_C@_08OBID@KERNEL32?$AA@"
+      },
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/04-read_bytes.json",
+      "evidence_id": "ev_f58c59bda250c3fafb472477c723fb95a4926d1ff47a84d9d5bfaa24acbd3590"
+    }
+  ],
+  "absolute_definitions": [
+    {
+      "symbol": "__except_list",
+      "value": 0,
+      "member": "build\\intel\\st_obj\\exsup.obj",
+      "member_header_offset": 595672,
+      "member_sha256": "1b5106b67ce8c9b7e9668d096890209d45c5ddbc0e492c229f606ef89392bce4"
+    },
+    {
+      "symbol": "__tls_array",
+      "value": 44,
+      "member": "build\\intel\\st_obj\\atlssup.obj",
+      "member_header_offset": 755438,
+      "member_sha256": "2abfe22e0b1e3559556d53f8a818e11ea6bec466988eb3c0dae1f3cb4a74321e"
+    }
+  ],
+  "code_data_groups": [
+    {
+      "member": "..\\build\\intel\\st_obj\\87trig.obj",
+      "member_header_offset": 965394,
+      "member_sha256": "ca4830058eabbcc1a798f27a1ae4cf09975e3500b1c5a64b16275fa1a38f6ab1",
+      "code": {
+        "address": "0x418960",
+        "size": 43,
+        "section_index": 1,
+        "entries": [],
+        "library_symbols": [
+          "__fFCOS",
+          "__fFSIN"
+        ],
+        "basis": {
+          "kind": "unique_nonrelocated_code",
+          "offset": 0,
+          "size": 39
+        }
+      },
+      "data": {
+        "address": "0x423120",
+        "size": 114,
+        "section_index": 2,
+        "basis": {
+          "kind": "unique_initialized_symbol",
+          "symbol": ".data",
+          "size": 18
+        },
+        "evidence_path": ".analysis/rea/runs/2026-10-11T04-40-02.986Z-requests-1720639/00-read_bytes.json",
+        "evidence_id": "ev_f585a80429f6f35d273f39b3a7cd2b5c0ab75c5c2a4f84a4037271fa1621974b"
+      }
+    },
+    {
+      "member": "..\\build\\intel\\st_obj\\adj_fdiv.obj",
+      "member_header_offset": 969588,
+      "member_sha256": "1d15c93898522da7d9731fd955ca3a7dba073eefacca6334c185902239509573",
+      "code": {
+        "address": "0x4167f0",
+        "size": 3467,
+        "section_index": 1,
+        "entries": [
+          "0x004167F0",
+          "0x00416DA6",
+          "0x00416DB9",
+          "0x00416DCC",
+          "0x00416E18",
+          "0x00416E98",
+          "0x00416ECC",
+          "0x00416F18"
+        ],
+        "library_symbols": [
+          "_fdiv_main_routine",
+          "__adj_fdiv_r",
+          "__fdivp_sti_st",
+          "__fdivrp_sti_st",
+          "__adj_fdiv_m32",
+          "__adj_fdiv_m64",
+          "__adj_fdiv_m16i",
+          "__adj_fdiv_m32i",
+          "__adj_fdivr_m32",
+          "__adj_fdivr_m64",
+          "__adj_fdivr_m16i",
+          "__adj_fdivr_m32i",
+          "__safe_fdiv",
+          "__safe_fdivr",
+          "__fprem_common",
+          "__adj_fprem",
+          "__fprem1_common",
+          "__adj_fprem1",
+          "__safe_fprem",
+          "__safe_fprem1",
+          "__adj_fpatan",
+          "__adj_fptan"
+        ],
+        "basis": {
+          "kind": "unique_nonrelocated_code",
+          "offset": 292,
+          "size": 1793
+        }
+      },
+      "data": {
+        "address": "0x422f30",
+        "size": 352,
+        "section_index": 2,
+        "basis": {
+          "kind": "unique_initialized_symbol",
+          "symbol": "fprem_risc_table",
+          "size": 24
+        },
+        "evidence_path": ".analysis/rea/runs/2026-10-11T04-40-02.986Z-requests-1720639/01-read_bytes.json",
+        "evidence_id": "ev_5176e8ed2bd57ff9721f2a44761480e9f6538457d72aea989f5bed9b49324d70"
+      }
+    },
+    {
+      "member": "..\\build\\intel\\st_obj\\87tran.obj",
+      "member_header_offset": 962694,
+      "member_sha256": "587a044c014158e0f0d2890b6480326ec8353526bb3e017373c6299f355f8301",
+      "code": {
+        "address": "0x41cc00",
+        "size": 519,
+        "section_index": 1,
+        "entries": [
+          "0x0041CDA1"
+        ],
+        "library_symbols": [
+          "__rtinfnpop",
+          "__rtinfnpopse",
+          "__fFLN",
+          "__rtinfpop",
+          "__ffexpm1",
+          "__rtinfpopse",
+          "__fFEXP"
+        ],
+        "basis": {
+          "kind": "unique_nonrelocated_code",
+          "offset": 360,
+          "size": 73
+        }
+      },
+      "data": {
+        "address": "0x423ef0",
+        "size": 244,
+        "section_index": 2,
+        "basis": {
+          "kind": "unique_initialized_symbol",
+          "symbol": "_log2max",
+          "size": 20
+        },
+        "evidence_path": ".analysis/rea/runs/2026-10-11T05-42-20.681Z-coupled-requests-1791122/00-read_bytes.json",
+        "evidence_id": "ev_86e6cb7d19a108f9784a3a93e2ab193547dfcfc6258578eb1c0e07e753b3a3ce"
+      }
+    }
+  ],
+  "initialized_object_groups": [
+    {
+      "member": "..\\build\\intel\\st_obj\\fpinit.obj",
+      "member_header_offset": 936384,
+      "member_sha256": "08c95a176a368af279c043ccd0114da46b980db126db6ef365e1ae7f5ba91625",
+      "section_index": 1,
+      "offset": 0,
+      "size": 16,
+      "address": "0x423090",
+      "objects": [
+        {
+          "symbol_index": 10,
+          "symbol": "__fltused",
+          "size": 4
+        },
+        {
+          "symbol_index": 9,
+          "symbol": "__ldused",
+          "size": 4
+        },
+        {
+          "symbol_index": 8,
+          "symbol": "___fastflag",
+          "size": 4
+        },
+        {
+          "symbol_index": 7,
+          "symbol": "__adjust_fdiv",
+          "size": 4
+        }
+      ],
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-19-29.800Z-requests-1762049/05-read_bytes.json",
+      "evidence_id": "ev_a2f5d1c3fc5ef8319359d0881d566dc636ada695329883450840841b59790899"
+    },
+    {
+      "member": "build\\intel\\st_obj\\nlsdata1.obj",
+      "member_header_offset": 673712,
+      "member_sha256": "544b726b7b5fa34ef803e33a9156b15dffa2a4b9720e2c8a05617443925cc229",
+      "section_index": 1,
+      "offset": 0,
+      "size": 12,
+      "address": "0x42387c",
+      "objects": [
+        {
+          "symbol_index": 6,
+          "symbol": "___mb_cur_max",
+          "size": 4
+        },
+        {
+          "symbol_index": 5,
+          "symbol": "___decimal_point",
+          "size": 4
+        },
+        {
+          "symbol_index": 4,
+          "symbol": "___decimal_point_length",
+          "size": 4
+        }
+      ],
+      "evidence_path": ".analysis/rea/runs/2026-10-11T05-36-42.465Z-requests-1784528/00-read_bytes.json",
+      "evidence_id": "ev_b5bf61f78c4eecb0f1c01d471e91e46c88a67cfa311621b1d2b0a62f8e8c4119"
+    }
+  ]
+}
